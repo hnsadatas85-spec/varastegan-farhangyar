@@ -17,7 +17,7 @@
 <body>
    <header class="main-header">
 
-    <div class="logo-row">
+    <!-- <div class="logo-row">
 
         <img src="logo-farhangi.jpg"
              alt="لوگوی معاونت فرهنگی">
@@ -25,7 +25,9 @@
         <img src="logo-varastegan.jpg"
              alt="لوگوی علوم پزشکی وارستگان">
 
-    </div>
+    </div> -->
+
+    <img src="farhangyar.png" alt="فرهنگ‌یار وارستگان" class="mascot">
 
     <h1>فرهنگ‌یار وارستگان</h1>
 
@@ -96,6 +98,9 @@
     <p id="clubCount" class="club-count">
     تعداد کانون‌ها: ۱۰
 </p>
+
+
+<div class="clubs-container"></div>
 
 
       
@@ -388,6 +393,13 @@
 
 
 <footer class="main-footer" id="footer">
+    <div class="footer-logos">
+    <img src="logo-varastegan.jpg" alt="لوگوی علوم پزشکی وارستگان">
+    <img src="logo-farhangi.jpg" alt="لوگوی معاونت فرهنگی">
+</div>
+
+
+
 
     <h3>معاونت فرهنگی دانشجویی</h3>
 
@@ -559,7 +571,6 @@ function openClubPage(name, description, link) {
     };
 
     page.querySelector(".club-icon").textContent = icons[name] || "🌟";
-
     window.scrollTo(0, 0);
 }
 
@@ -588,22 +599,6 @@ function closeClubPage() {
 
 
 
-// اتصال به محیط تلگرام
-const tg = window.Telegram.WebApp;
-
-tg.ready();
-tg.expand();
-
-// دریافت اطلاعات اولیه کاربر
-const user = tg.initDataUnsafe.user;
-
-if (user) {
-    console.log("نام کاربر:", user.first_name);
-    console.log("نام خانوادگی:", user.last_name || "");
-    console.log("شناسه تلگرام:", user.id);
-} else {
-    console.log("برنامه خارج از محیط تلگرام باز شده است.");
-}
 
 
 
@@ -631,6 +626,47 @@ if (user) {
 }
 
 </script>
+
+
+
+
+<!-- صفحه اختصاصی کانون -->
+<section id="clubPage" class="club-page" style="display: none;">
+
+    <button onclick="closeClubPage()" class="back-button">
+        ← بازگشت به صفحه اصلی
+    </button>
+
+    <div class="club-detail-card">
+
+        <div class="club-icon">🌟</div>
+
+        <h1 id="clubPageTitle"></h1>
+
+        <p id="clubPageDescription"></p>
+
+        <a id="clubPageLink" href="#" target="_blank" class="club-link">
+            ورود به کانال کانون
+        </a>
+
+        <div class="club-extra-section">
+            <h2>فعالیت‌های کانون</h2>
+            <p>اطلاعات فعالیت‌های کانون به‌زودی منتشر می‌شود.</p>
+        </div>
+
+        <div class="club-extra-section">
+            <h2>برنامه‌های پیش‌رو</h2>
+            <p>برنامه‌های آینده کانون به‌زودی اعلام می‌شود.</p>
+        </div>
+
+        <div class="club-extra-section">
+            <h2>گزارش تصویری</h2>
+            <p>تصاویر و گزارش برنامه‌های کانون در این بخش قرار می‌گیرد.</p>
+        </div>
+
+    </div>
+
+</section>
 
    
  
