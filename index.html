@@ -7,6 +7,9 @@
     <title>فرهنگ‌یار وارستگان</title>
 
     <link rel="stylesheet" href="style.css">
+
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
 </head>
 
 
@@ -30,6 +33,10 @@
         درگاه یکپارچه کانون‌های فرهنگی و دانشجویی
         علوم پزشکی وارستگان
     </p>
+    <p id="telegramWelcome"></p>
+
+
+
 
 </header>
 
@@ -581,12 +588,49 @@ function closeClubPage() {
 
 
 
+// اتصال به محیط تلگرام
+const tg = window.Telegram.WebApp;
+
+tg.ready();
+tg.expand();
+
+// دریافت اطلاعات اولیه کاربر
+const user = tg.initDataUnsafe.user;
+
+if (user) {
+    console.log("نام کاربر:", user.first_name);
+    console.log("نام خانوادگی:", user.last_name || "");
+    console.log("شناسه تلگرام:", user.id);
+} else {
+    console.log("برنامه خارج از محیط تلگرام باز شده است.");
+}
 
 
 
 
 
 
+// اتصال به تلگرام
+const tg = window.Telegram.WebApp;
+
+tg.ready();
+tg.expand();
+
+// دریافت اطلاعات کاربر
+const user = tg.initDataUnsafe.user;
+
+if (user) {
+
+    document.getElementById("telegramWelcome").textContent =
+        "سلام " + user.first_name + " عزیز! به فرهنگ‌یار وارستگان خوش آمدی.";
+
+    console.log("نام کاربر:", user.first_name);
+    console.log("نام خانوادگی:", user.last_name || "");
+    console.log("شناسه تلگرام:", user.id);
+
+} else {
+    console.log("برنامه خارج از محیط تلگرام باز شده است.");
+}
 
 </script>
 
