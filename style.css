@@ -264,14 +264,15 @@ h1 {
 #clubSearch {
     width: 100%;
     max-width: 500px;
+    box-sizing: border-box;
     display: block;
     margin: 25px auto;
     padding: 15px;
-    border: 2px solid #1769AA;
-    border-radius: 10px;
+    border: 2px solid var(--accent);
+    border-radius: 12px;
     font-family: "B Nazanin", Tahoma, sans-serif;
     font-size: 18px;
-    text-align: right;
+    text-align: center;
     outline: none;
 }
 
