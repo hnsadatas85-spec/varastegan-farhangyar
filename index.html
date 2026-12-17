@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>فرهنگ‌یار وارستگان</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+   <header class="main-header">
+
+    <div class="logo-row">
+
+        <img src="logo-farhangi.jpg"
+             alt="لوگوی معاونت فرهنگی">
+
+        <img src="logo-varastegan.jpg"
+             alt="لوگوی علوم پزشکی وارستگان">
+
+    </div>
+
+    <h1>فرهنگ‌یار وارستگان</h1>
+
+    <p>
+        درگاه یکپارچه کانون‌های فرهنگی و دانشجویی
+        علوم پزشکی وارستگان
+    </p>
+
+</header>
+
+<nav class="main-nav">
+    <a href="#intro">معرفی</a>
+    <a href="#clubs">کانون‌ها</a>
+    <a href="#footer">ارتباط با ما</a>
+</nav>
+
+<section class="intro-section" id="intro">
+
+    <h2>به خانواده فرهنگی وارستگان خوش آمدید</h2>
+
+    <p>
+        معاونت فرهنگی دانشجویی علوم پزشکی وارستگان،
+        بستری برای شکوفایی استعدادها، خلاقیت‌ها
+        و مشارکت دانشجویان در فعالیت‌های فرهنگی و اجتماعی است.
+    </p>
+
+</section>
+
+
+<!-- <section class="stats-section">
+
+    <div class="stat-card">
+        <h3>۱۰</h3>
+        <p>کانون فرهنگی و دانشجویی</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>۵</h3>
+        <p>حوزه فعالیت</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>۱</h3>
+        <p>خانواده فرهنگی وارستگان</p>
+    </div>
+
+</section> -->
+
+
+
+
+<section class="clubs-section" id="clubs">
+
+    <h2>کانون‌های فرهنگی و دانشجویی</h2>
+    
+
+
+    <input
+    type="text"
+    id="clubSearch"
+    placeholder="نام کانون موردنظر را جست‌وجو کنید..."
+    >
+
+    <p id="clubCount" class="club-count">
+    تعداد کانون‌ها: ۱۰
+</p>
+
+
+      
+
+
+
+
+   <div class="club-card" onclick="openClubPage(
+    'کانون انارستان',
+    'بستری برای علاقه‌مندان به شعر، ادبیات و فعالیت‌های ادبی',
+    'https://t.me/anarestan_varastegan1400'
+)">
+
+    <span class="club-icon">📚</span>
+
+    <h3>کانون شعر و ادب انارستان</h3>
+
+    <p class="club-description">
+        بستری برای علاقه‌مندان به شعر، ادبیات و فعالیت‌های ادبی
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/anarestan_varastegan1400"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+
+
+
+
+   <div class="club-card" onclick="openClubPage(
+    'کانون میکروفن',
+    'بستری برای علاقه‌مندان به فن بیان، گویندگی، اجرا و تولید محتوای صوتی',
+    'https://t.me/microfonvarastegan'
+)">
+
+    <span class="club-icon">🎙️</span>
+    <h3>کانون میکروفن</h3>
+
+    <p class="club-description">
+        بستری برای علاقه‌مندان به فن بیان، گویندگی، اجرا و تولید محتوای صوتی
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/microfonvarastegan"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+
+
+
+
+
+
+    <div class="club-card" onclick="openClubPage(
+    'کانون لایرا',
+    'فضایی برای علاقه‌مندان به موسیقی، نوازندگی، آواز و فعالیت‌های هنری',
+    'https://t.me/music_vums'
+)">
+
+    <span class="club-icon">🎵</span>
+    <h3>کانون موسیقی لایرا</h3>
+
+    <p class="club-description">
+        فضایی برای علاقه‌مندان به موسیقی، نوازندگی، آواز و فعالیت‌های هنری
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/music_vums"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+
+
+
+
+  <div class="club-card" onclick="openClubPage(
+    'کانون جان‌نواز',
+    'فرصتی برای تجربه بازیگری، نمایشنامه‌خوانی و هنرهای نمایشی',
+    'https://t.me/theater_vums'
+)">
+
+    <span class="club-icon">🎭</span>
+    <h3>کانون تئاتر جان‌نواز</h3>
+
+    <p class="club-description">
+        فرصتی برای تجربه بازیگری، نمایشنامه‌خوانی و هنرهای نمایشی
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/theater_vums"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+
+
+
+
+   <div class="club-card" onclick="openClubPage(
+    'کانون ماوا',
+    'بستری برای انس با قرآن کریم، معارف اهل‌بیت و فعالیت‌های قرآنی',
+    'https://t.me/varastegan_maava'
+)">
+
+    <span class="club-icon">📿</span>
+    <h3>کانون قرآن و عترت ماوا</h3>
+
+    <p class="club-description">
+        بستری برای انس با قرآن کریم، معارف اهل‌بیت و فعالیت‌های قرآنی
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/varastegan_maava"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+
+
+   <div class="club-card" onclick="openClubPage(
+    'جمعیت هلال احمر',
+    'فرصتی برای مشارکت در فعالیت‌های داوطلبانه، امدادی و بشردوستانه',
+    'https://t.me/rcs_vums'
+)">
+
+    <span class="club-icon">🦺</span>
+    <h3>جمعیت هلال احمر</h3>
+
+    <p class="club-description">
+        فرصتی برای مشارکت در فعالیت‌های داوطلبانه، امدادی و بشردوستانه
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/rcs_vums"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+
+
+
+
+
+    <div class="club-card" onclick="openClubPage(
+    'بسیج دانشجویی',
+    'بستری برای مشارکت در فعالیت‌های فرهنگی، اجتماعی و دانشجویی',
+    'https://t.me/Varastegan_bsj'
+)">
+
+    <span class="club-icon">✉️</span>
+    <h3>بسیج دانشجویی</h3>
+
+    <p class="club-description">
+        بستری برای مشارکت در فعالیت‌های فرهنگی، اجتماعی و دانشجویی
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/Varastegan_bsj"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+
+
+
+   <div class="club-card" onclick="openClubPage(
+    'کانون جوی‌لند',
+    'فضایی برای نشاط، سرگرمی، ورزش و فعالیت‌های گروهی',
+    'https://t.me/joyland_varastegann'
+)">
+
+    <span class="club-icon">⚽</span>
+    <h3>کانون جوی‌لند</h3>
+
+    <p class="club-description">
+        فضایی برای نشاط، سرگرمی، ورزش و فعالیت‌های گروهی
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/joyland_varastegann"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+
+
+  <div class="club-card" onclick="openClubPage(
+    'کانون همتایاران',
+    'فرصتی برای ارتقای آگاهی روان‌شناختی و مهارت‌های فردی',
+    'https://t.me/hamtayarvarastegan'
+)">
+
+    <span class="club-icon">🤝</span>
+    <h3>کانون همتایاران</h3>
+
+    <p class="club-description">
+        فرصتی برای ارتقای آگاهی روان‌شناختی و مهارت‌های فردی
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/hamtayarvarastegan"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+<div class="club-card" onclick="openClubPage(
+    'خیریه تبسم',
+    'بستری برای فعالیت‌های خیرخواهانه، مسئولیت اجتماعی و نیکوکاری',
+    'https://t.me/Tabassom_VUMS'
+)">
+
+    <span class="club-icon">❤️</span>
+    <h3>خیریه تبسم</h3>
+
+    <p class="club-description">
+        بستری برای فعالیت‌های خیرخواهانه، مسئولیت اجتماعی و نیکوکاری
+    </p>
+
+    <a class="club-button"
+       href="https://t.me/Tabassom_VUMS"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        ورود به کانال
+    </a>
+
+</div>
+
+
+</div>
+<p id="noResults" style="display: none;">
+    کانونی با این نام پیدا نشد!
+</p>
+</section>
+
+<section class="contact-section">
+
+    <h2>ارتباط با معاونت فرهنگی</h2>
+
+    <p>
+        برای دریافت اطلاعات بیشتر و پیگیری فعالیت‌های فرهنگی،
+        از راه‌های ارتباطی زیر استفاده کنید.
+    </p>
+
+
+    <a href="#" class="contact-button">
+        ارتباط با ما
+    </a>
+
+</section>
+
+
+<footer class="main-footer" id="footer">
+
+    <h3>معاونت فرهنگی دانشجویی</h3>
+
+    <p>علوم پزشکی وارستگان</p>
+
+    <p>خانه‌ای برای فرهنگ، هنر و فعالیت‌های دانشجویی</p>
+
+    <div class="footer-bottom">
+        © تمامی حقوق متعلق به علوم پزشکی وارستگان است.
+    </div>
+
+</footer>
+
+<button id="backToTop" title="بازگشت به بالا">
+    ↑
+</button>
+
+
+
+
+<section id="clubPage" class="club-page" style="display:none;">
+
+    <button onclick="closeClubPage()" class="back-button">
+        ← بازگشت به کانون‌ها
+    </button>
+
+    <div class="club-profile">
+        <span class="club-icon">📚</span>
+
+        <h2 id="clubPageTitle">کانون انارستان</h2>
+
+        <p id="clubPageDescription">
+            بستری برای علاقه‌مندان به شعر، ادبیات و فعالیت‌های ادبی
+        </p>
+
+        <a id="clubPageLink"
+           href="https://t.me/anarestan_varastegan1400"
+           target="_blank"
+           class="club-button">
+            ورود به کانال انارستان
+        </a>
+
+        <div class="club-extra">
+
+    <div class="extra-box">
+        <h3>فعالیت‌های کانون</h3>
+        <p>گزارش فعالیت‌ها و برنامه‌های برگزارشده کانون در این بخش قرار می‌گیرد.</p>
+    </div>
+
+    <div class="extra-box">
+        <h3>برنامه‌های پیش‌رو</h3>
+        <p>اطلاع‌رسانی برنامه‌ها و رویدادهای آینده کانون در این بخش انجام می‌شود.</p>
+    </div>
+
+    <div class="extra-box">
+        <h3>گزارش تصویری</h3>
+        <p>تصاویر و گزارش‌های تصویری فعالیت‌های کانون در این قسمت نمایش داده می‌شود.</p>
+    </div>
+
+</div>
+
+
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<script>
+
+// جست‌وجوی کانون‌ها
+const searchInput = document.getElementById("clubSearch");
+const clubCards = document.querySelectorAll(".club-card");
+const noResults = document.getElementById("noResults");
+const clubCount = document.getElementById("clubCount");
+
+searchInput.addEventListener("input", function() {
+
+    const searchText = this.value.trim().toLowerCase();
+    let visibleCount = 0;
+
+    clubCards.forEach(function(card) {
+        
+
+        const clubName = card.textContent.toLowerCase();
+
+        if (clubName.includes(searchText)) {
+            card.style.display = "";
+            visibleCount++;
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+
+    clubCount.textContent =
+    "تعداد کانون‌های نمایش داده‌شده: " + visibleCount;
+    
+
+    noResults.style.display =
+        visibleCount === 0 ? "block" : "none";
+
+});
+
+
+// دکمه بازگشت به بالای صفحه
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function() {
+
+    backToTop.style.display =
+        window.scrollY > 200 ? "block" : "none";
+
+});
+
+backToTop.addEventListener("click", function() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
+
+
+
+
+
+// باز کردن صفحه اختصاصی کانون
+function openClubPage(name, description, link) {
+
+    document.querySelector(".main-header").style.display = "none";
+    document.querySelector(".main-nav").style.display = "none";
+    document.querySelector(".intro-section").style.display = "none";
+    document.querySelector(".clubs-section").style.display = "none";
+    document.querySelector(".main-footer").style.display = "none";
+
+    const page = document.getElementById("clubPage");
+
+    page.style.display = "block";
+
+    document.getElementById("clubPageTitle").textContent = name;
+
+    document.getElementById("clubPageDescription").textContent = description;
+
+    document.getElementById("clubPageLink").href = link;
+    document.getElementById("clubPageLink").textContent =
+    "ورود به کانال " + name.replace("کانون ", "");
+
+    const icons = {
+        "کانون انارستان": "📚",
+        "کانون میکروفن": "🎙️",
+        "کانون لایرا": "🎵",
+        "کانون جان‌نواز": "🎭",
+        "کانون ماوا": "📿",
+        "جمعیت هلال احمر": "🦺",
+        "بسیج دانشجویی": "✉️",
+        "کانون جوی‌لند": "⚽",
+        "کانون همتایاران": "🤝",
+        "خیریه تبسم": "❤️"
+    };
+
+    page.querySelector(".club-icon").textContent = icons[name] || "🌟";
+
+    window.scrollTo(0, 0);
+}
+
+
+// بازگشت به صفحه اصلی
+function closeClubPage() {
+
+    document.getElementById("clubPage").style.display = "none";
+
+    document.querySelector(".main-header").style.display = "";
+    document.querySelector(".main-nav").style.display = "";
+    document.querySelector(".intro-section").style.display = "";
+    document.querySelector(".clubs-section").style.display = "";
+    document.querySelector(".main-footer").style.display = "";
+
+    window.scrollTo(0, 0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+
+   
+ 
+</body>
+</html>
